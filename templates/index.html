@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html><head><title>Recruitment System</title></head>
+<body>
+<h1>Recruitment System</h1>
+<form action="/add" method="POST">
+<input name="name" placeholder="Name" required>
+<input name="email" placeholder="Email" required>
+<input name="skills" placeholder="Skills" required>
+<select name="status"><option>Applied</option><option>Shortlisted</option><option>Rejected</option></select>
+<button>Add</button>
+</form>
+<hr>
+{% for c in candidates %}
+<p><b>{{c[1]}}</b> - {{c[2]}} - {{c[3]}} - {{c[4]}}</p>
+{% endfor %}
+</body></html>
